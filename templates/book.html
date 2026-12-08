@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}{{ book.title }}{% endblock %}
+{% block content %}
+  <p><a href="{{ url_for('home') }}">&larr; Back to all books</a></p>
+  <article class="detail">
+    <span class="tag {{ book.category|lower }}">{{ book.category }}</span>
+    <h1>{{ book.title }}</h1>
+    <p class="author">by {{ book.author }}</p>
+    <p>{{ book.summary }}</p>
+    <p class="price">Rs {{ book.price }}</p>
+  </article>
+{% endblock %}
