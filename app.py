@@ -15,6 +15,8 @@ BOOKS = [
      "category": "DevOps", "summary": "Commits, branches, pull requests and collaboration."},
     {"id": 6, "title": "Database Fundamentals", "author": "N. Iqbal", "price": 1350,
      "category": "Programming", "summary": "Tables, keys, queries and normalisation."},
+         {"id": 7, "title": "The Alchemist", "author": "Paulo Coelho", "price": 1200,
+     "category": "Fiction", "summary": "A shepherd travels in search of treasure."},
 ]
 
 CATEGORIES = sorted({book["category"] for book in BOOKS})
